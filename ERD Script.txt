@@ -1,0 +1,25 @@
+A local training center needs a database to keep track of its students, the courses offered, the instructors, the classrooms used, and materials available for borrowing.
+
+Students:
+Each student has a unique ID, a first name, a last name, an email address, a phone number, and a registration date. Students can enroll in multiple courses.
+
+Instructors:
+Each instructor has a unique ID, a first name, a last name, an email address, a phone number, and a hire date. Each course is led by one instructor.
+
+Courses:
+The training center offers several courses. Each course has a unique course ID, a title, a description, a start date, an end date, a maximum capacity, and is assigned to one instructor. A course can have many enrolled students.
+
+Course Enrollment:
+When a student enrolls in a course, the system records the enrollment date. A student can enroll in many courses, and a course can have many students.
+
+Classrooms:
+Courses take place in classrooms. Each classroom has a unique ID, a name or number, a capacity, and a location. One classroom can host multiple courses at different times.
+
+Course Schedule:
+Each course has scheduled sessions. A schedule includes the day of the week, start time, end time, and the classroom used.
+
+Training Materials:
+The center provides shared training materials or tools. Each material has a unique ID, a name, a condition, and a last maintenance date. Students can borrow materials for temporary use.
+
+Material Borrowing:
+When a student borrows a material, the system records the borrowing date and the expected return date. Materials can be borrowed by different students over time, and students can borrow multiple materials.
